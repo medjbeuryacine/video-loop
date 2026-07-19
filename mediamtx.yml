@@ -1,0 +1,9 @@
+logLevel: info
+logDestinations: [stdout]
+
+rtspAddress: :8555
+protocols: [tcp]
+
+paths:
+  live:
+    source: publisher
